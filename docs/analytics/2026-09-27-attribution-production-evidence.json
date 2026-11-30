@@ -1,0 +1,67 @@
+{
+  "commit": "61215e7",
+  "projectId": 104940,
+  "deployment": "dpl_9E21uiegoKCxMnB6zJvokHhznoFP",
+  "browser": "Chrome via Computer",
+  "referral": {
+    "query": "SELECT timestamp, event, uuid, distinct_id, properties.$current_url AS url, properties.$referrer AS referrer, properties.$referring_domain AS domain FROM events WHERE timestamp >= toDateTime('2026-09-27 12:48:00') AND timestamp < toDateTime('2026-09-27 12:52:00') AND distinct_id IN ('01a0e2e9-7c76-72a7-9449-e421f7747a6c', '01a0e2ea-dfde-7f19-92c7-886a93a9a0a5') ORDER BY timestamp LIMIT 100",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "timestamp|event|uuid|distinct_id|url|referrer|domain\n2026-09-27T12:49:08.007000Z|$pageview|01a0e2e9-7c86-7de8-965b-fcdcd28e5dd4|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:08.842000Z|sponsor_impression|01a0e2e9-8095-7cea-8798-5a8485727223|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:08.843000Z|sponsor_impression|01a0e2e9-8091-7b07-8f96-59744f6386e9|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:08.854000Z|sponsor_impression|01a0e2e9-8096-7982-bcb5-937f4e7f08bb|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:13.096000Z|$web_vitals|01a0e2e9-9134-70d8-bfca-affeefdb6885|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:18.234000Z|action_clicked|01a0e2e9-a3ad-7240-ae2f-d89e0114a91c|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/zh-hans/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:18.235000Z|$pageview|01a0e2e9-a507-7ada-ac4f-00752fe77095|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/zh-hans/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:18.235000Z|locale_changed|01a0e2e9-a3aa-7725-9814-055f308b38df|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/zh-hans/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:19.180000Z|sponsor_impression|01a0e2e9-a8f5-7d52-b3a1-4364231526ca|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/zh-hans/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:19.180000Z|sponsor_impression|01a0e2e9-a8f2-7b4e-9954-80a33eb918bb|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/zh-hans/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:19.193000Z|sponsor_impression|01a0e2e9-a8f8-72c6-a26d-9fc5591981fa|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/zh-hans/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:23.252000Z|$web_vitals|01a0e2e9-b8de-77a5-9879-7112fdda2c7d|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:37.694000Z|locale_changed|01a0e2e9-f115-7ba1-9c5c-76278f787e26|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:37.695000Z|$pageview|01a0e2e9-f12c-7c1c-bd5d-efd5f73fcd02|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:37.695000Z|action_clicked|01a0e2e9-f116-78cd-9c94-129e35ea2408|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:38.686000Z|sponsor_impression|01a0e2e9-f517-7331-a0e1-245c355d6b8f|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:38.687000Z|sponsor_impression|01a0e2e9-f51b-7aba-af55-e2233fa93a37|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:49:38.690000Z|sponsor_impression|01a0e2e9-f51e-72bd-af40-bf6857ced0fa|01a0e2e9-7c76-72a7-9449-e421f7747a6c|https://www.unmarker.it/|http://localhost:8767/attribution-61215e7.html|localhost:8767\n2026-09-27T12:50:38.849000Z|$pageview|01a0e2ea-dfe4-77c6-a270-e7955e07a1e5|01a0e2ea-dfde-7f19-92c7-886a93a9a0a5|https://www.unmarker.it/|$direct|$direct\n2026-09-27T12:50:40.002000Z|sponsor_impression|01a0e2ea-e4ad-71e6-8a57-471556bb8ece|01a0e2ea-dfde-7f19-92c7-886a93a9a0a5|https://www.unmarker.it/|$direct|$direct\n2026-09-27T12:50:40.011000Z|sponsor_impression|01a0e2ea-e4b1-7bf0-be3e-72f627698361|01a0e2ea-dfde-7f19-92c7-886a93a9a0a5|https://www.unmarker.it/|$direct|$direct\n2026-09-27T12:50:40.014000Z|sponsor_impression|01a0e2ea-e4b4-7bb2-bcce-ce65ff3e0d37|01a0e2ea-dfde-7f19-92c7-886a93a9a0a5|https://www.unmarker.it/|$direct|$direct\n2026-09-27T12:50:43.853000Z|$web_vitals|01a0e2ea-f3bc-77dd-b393-788ba6be2a6a|01a0e2ea-dfde-7f19-92c7-886a93a9a0a5|https://www.unmarker.it/|$direct|$direct\n2026-09-27T12:50:52.315000Z|$web_vitals|01a0e2eb-14c2-7b61-ba64-5d680e001fb8|01a0e2ea-dfde-7f19-92c7-886a93a9a0a5|https://www.unmarker.it/|$direct|$direct"
+        },
+        {
+          "type": "text",
+          "text": "{\"conversation_id\":\"01a0e2eb-cd74-7326-9ed1-3a9cd02eb021\"}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "beforeConsent": {
+    "content": [
+      {
+        "type": "text",
+        "text": "timestamp|uuid|distinct_id|url|referrer|referring_domain|consent_version"
+      },
+      {
+        "type": "text",
+        "text": "{\"conversation_id\":\"01a0e2e9-357a-7eb8-ba57-c0eb1ab1c460\"}"
+      }
+    ],
+    "isError": false
+  },
+  "withdrawal": {
+    "query": "SELECT timestamp, event, properties.$current_url AS url, properties.$referrer AS referrer, properties.$referring_domain AS domain FROM events WHERE timestamp >= toDateTime('2026-09-27 12:49:58') AND timestamp < toDateTime('2026-09-27 12:50:30') AND (distinct_id = '01a0e2e9-7c76-72a7-9449-e421f7747a6c' OR properties.$referring_domain = 'localhost:8767') ORDER BY timestamp LIMIT 30",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "timestamp|event|url|referrer|domain"
+        },
+        {
+          "type": "text",
+          "text": "{\"conversation_id\":\"01a0e2ea-c795-7709-b791-7a2ef7f09d04\"}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "direct": {
+    "query": "SELECT timestamp, uuid, distinct_id, properties.$current_url AS url, properties.$referrer AS referrer, properties.$referring_domain AS domain FROM events WHERE timestamp >= toDateTime('2026-09-27 12:50:33') AND event = '$pageview' ORDER BY timestamp LIMIT 10",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "timestamp|uuid|distinct_id|url|referrer|domain\n2026-09-27T12:50:38.849000Z|01a0e2ea-dfe4-77c6-a270-e7955e07a1e5|01a0e2ea-dfde-7f19-92c7-886a93a9a0a5|https://www.unmarker.it/|$direct|$direct"
+        },
+        {
+          "type": "text",
+          "text": "{\"conversation_id\":\"01a0e2eb-1c61-78a4-ad34-6de8aa4586cd\"}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

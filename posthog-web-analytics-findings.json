@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "auditedAt": "2026-09-27T12:30:30.224Z",
+  "windowDays": 7,
+  "expandedFromDefault": false,
+  "findings": [
+    {
+      "checkId": "dark_authorized_urls",
+      "severity": "warning",
+      "title": "Dominio apex autorizzato senza pageview",
+      "affected": [
+        "unmarker.it"
+      ],
+      "evidence": [
+        "unmarker.it: 0 pageview; totale progetto 1.2k.",
+        "www.unmarker.it: 1.2k pageview; il dominio apex reindirizza a www."
+      ],
+      "remediationUrl": "https://posthog.com/docs/web-analytics/troubleshooting",
+      "fix": {
+        "type": "manual",
+        "applied": false,
+        "summary": "La regola segnala il dominio autorizzato senza eventi, ma il redirect pubblico a www spiega il risultato. Nessuna perdita di traffico dimostrata."
+      }
+    },
+    {
+      "checkId": "pageleave_coverage",
+      "severity": "info",
+      "title": "Pageleave assenti",
+      "affected": [
+        "www.unmarker.it"
+      ],
+      "evidence": [
+        "1.2k pageview, 0 pageleave, rapporto 0.000."
+      ],
+      "remediationUrl": "https://posthog.com/docs/libraries/js#config",
+      "fix": {
+        "type": "manual",
+        "applied": false,
+        "summary": "capture_pageleave è disabilitato; valutare attivazione per i soli consenzienti se servono queste misure. Non è una causa dimostrata del drop."
+      }
+    },
+    {
+      "checkId": "duplicate_canonical_urls",
+      "severity": "info",
+      "title": "Pagina / osservata anche nel proxy di Google Translate",
+      "affected": [
+        "www.unmarker.it",
+        "www-unmarker-it.translate.goog"
+      ],
+      "evidence": [
+        "/ su due host: 1.1k pageview complessive.",
+        "Host Google Translate: una sola pageview nel progetto."
+      ],
+      "remediationUrl": "https://posthog.com/docs/web-analytics/troubleshooting",
+      "fix": {
+        "type": "manual",
+        "applied": false,
+        "summary": "Volume marginale compatibile con traduzione della pagina; i confronti principali filtrano www.unmarker.it."
+      }
+    }
+  ],
+  "passed": [
+    "partial_reverse_proxy",
+    "web_vitals_coverage"
+  ],
+  "skipped": []
+}

@@ -1,0 +1,1291 @@
+{
+  "project": "Unmarker.it",
+  "projectId": 104940,
+  "period": {
+    "start": "2026-09-02",
+    "endExclusive": "2026-10-02",
+    "timezone": "UTC",
+    "days": 30
+  },
+  "generated": "2026-10-02",
+  "filters": {
+    "hosts": [
+      "www.unmarker.it",
+      "unmarker.it"
+    ],
+    "trafficType": "Regular",
+    "excludedTestDistinctIds": [
+      "01a0e2e9-7c76-72a7-9449-e421f7747a6c",
+      "01a0e2ea-dfde-7f19-92c7-886a93a9a0a5"
+    ]
+  },
+  "tables": {
+    "coverage": [
+      {
+        "event": "$pageview",
+        "traffic_type": "Regular",
+        "events": 12078,
+        "visitors": 3798,
+        "first_seen": "2026-09-02T00:04:44.607000Z",
+        "last_seen": "2026-10-01T23:57:41.631000Z"
+      },
+      {
+        "event": "$pageview",
+        "traffic_type": "Bot",
+        "events": 12,
+        "visitors": 12,
+        "first_seen": "2026-09-10T18:42:13.498000Z",
+        "last_seen": "2026-09-16T08:25:27.017000Z"
+      },
+      {
+        "event": "sponsor_clicked",
+        "traffic_type": "Regular",
+        "events": 19,
+        "visitors": 12,
+        "first_seen": "2026-09-18T11:09:28.409000Z",
+        "last_seen": "2026-09-30T15:46:27.117000Z"
+      },
+      {
+        "event": "sponsor_impression",
+        "traffic_type": "Regular",
+        "events": 5625,
+        "visitors": 507,
+        "first_seen": "2026-09-18T10:40:38.041000Z",
+        "last_seen": "2026-10-01T23:57:42.571000Z"
+      }
+    ],
+    "sponsorAudit": [
+      {
+        "event": "sponsor_clicked",
+        "tracking_version": 1,
+        "sponsor_kind": "house",
+        "location": "mobile_top",
+        "events": 9,
+        "impression_ids": 8,
+        "first_seen": "2026-09-19T07:04:03.180000Z",
+        "last_seen": "2026-09-26T02:03:35.082000Z"
+      },
+      {
+        "event": "sponsor_clicked",
+        "tracking_version": 1,
+        "sponsor_kind": "house",
+        "location": "desktop_left",
+        "events": 8,
+        "impression_ids": 8,
+        "first_seen": "2026-09-18T11:09:28.409000Z",
+        "last_seen": "2026-09-30T15:46:27.117000Z"
+      },
+      {
+        "event": "sponsor_clicked",
+        "tracking_version": 1,
+        "sponsor_kind": "house",
+        "location": "desktop_right",
+        "events": 2,
+        "impression_ids": 2,
+        "first_seen": "2026-09-20T00:23:10.069000Z",
+        "last_seen": "2026-09-29T11:26:23.978000Z"
+      },
+      {
+        "event": "sponsor_impression",
+        "tracking_version": 1,
+        "sponsor_kind": "house",
+        "location": "mobile_top",
+        "events": 2988,
+        "impression_ids": 2988,
+        "first_seen": "2026-09-18T10:43:38.068000Z",
+        "last_seen": "2026-10-01T23:13:09.087000Z"
+      },
+      {
+        "event": "sponsor_impression",
+        "tracking_version": 1,
+        "sponsor_kind": "house",
+        "location": "desktop_left",
+        "events": 1758,
+        "impression_ids": 1758,
+        "first_seen": "2026-09-18T10:40:38.041000Z",
+        "last_seen": "2026-10-01T23:57:42.569000Z"
+      },
+      {
+        "event": "sponsor_impression",
+        "tracking_version": 1,
+        "sponsor_kind": "house",
+        "location": "desktop_right",
+        "events": 879,
+        "impression_ids": 879,
+        "first_seen": "2026-09-18T10:40:38.043000Z",
+        "last_seen": "2026-10-01T23:57:42.571000Z"
+      }
+    ],
+    "sponsors": [
+      {
+        "sponsor": "mycodosing",
+        "location": "desktop_left",
+        "impressions": 879,
+        "clicks": 4,
+        "reached_users": 183,
+        "clicking_users": 4
+      },
+      {
+        "sponsor": "mycodosing",
+        "location": "mobile_top",
+        "impressions": 1003,
+        "clicks": 2,
+        "reached_users": 336,
+        "clicking_users": 1
+      },
+      {
+        "sponsor": "sloliday",
+        "location": "desktop_right",
+        "impressions": 879,
+        "clicks": 2,
+        "reached_users": 183,
+        "clicking_users": 2
+      },
+      {
+        "sponsor": "sloliday",
+        "location": "mobile_top",
+        "impressions": 985,
+        "clicks": 3,
+        "reached_users": 334,
+        "clicking_users": 3
+      },
+      {
+        "sponsor": "stickering.com",
+        "location": "desktop_left",
+        "impressions": 879,
+        "clicks": 4,
+        "reached_users": 183,
+        "clicking_users": 4
+      },
+      {
+        "sponsor": "stickering.com",
+        "location": "mobile_top",
+        "impressions": 1000,
+        "clicks": 4,
+        "reached_users": 337,
+        "clicking_users": 4
+      }
+    ],
+    "daily": [
+      {
+        "day": "2026-09-02",
+        "visitors": 304,
+        "pageviews": 583,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-03",
+        "visitors": 287,
+        "pageviews": 644,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-04",
+        "visitors": 303,
+        "pageviews": 640,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-05",
+        "visitors": 251,
+        "pageviews": 542,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-06",
+        "visitors": 234,
+        "pageviews": 548,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-07",
+        "visitors": 331,
+        "pageviews": 629,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-08",
+        "visitors": 302,
+        "pageviews": 581,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-09",
+        "visitors": 325,
+        "pageviews": 606,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-10",
+        "visitors": 314,
+        "pageviews": 613,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-11",
+        "visitors": 300,
+        "pageviews": 607,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-12",
+        "visitors": 258,
+        "pageviews": 484,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-13",
+        "visitors": 286,
+        "pageviews": 589,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-14",
+        "visitors": 310,
+        "pageviews": 650,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-15",
+        "visitors": 313,
+        "pageviews": 704,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-16",
+        "visitors": 317,
+        "pageviews": 624,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-17",
+        "visitors": 357,
+        "pageviews": 625,
+        "impressions": 0,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-18",
+        "visitors": 210,
+        "pageviews": 441,
+        "impressions": 328,
+        "clicks": 1
+      },
+      {
+        "day": "2026-09-19",
+        "visitors": 66,
+        "pageviews": 117,
+        "impressions": 298,
+        "clicks": 6
+      },
+      {
+        "day": "2026-09-20",
+        "visitors": 60,
+        "pageviews": 99,
+        "impressions": 269,
+        "clicks": 1
+      },
+      {
+        "day": "2026-09-21",
+        "visitors": 74,
+        "pageviews": 223,
+        "impressions": 601,
+        "clicks": 2
+      },
+      {
+        "day": "2026-09-22",
+        "visitors": 66,
+        "pageviews": 143,
+        "impressions": 379,
+        "clicks": 2
+      },
+      {
+        "day": "2026-09-23",
+        "visitors": 64,
+        "pageviews": 154,
+        "impressions": 362,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-24",
+        "visitors": 64,
+        "pageviews": 242,
+        "impressions": 684,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-25",
+        "visitors": 61,
+        "pageviews": 202,
+        "impressions": 567,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-26",
+        "visitors": 53,
+        "pageviews": 138,
+        "impressions": 377,
+        "clicks": 2
+      },
+      {
+        "day": "2026-09-27",
+        "visitors": 50,
+        "pageviews": 136,
+        "impressions": 332,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-28",
+        "visitors": 61,
+        "pageviews": 143,
+        "impressions": 392,
+        "clicks": 0
+      },
+      {
+        "day": "2026-09-29",
+        "visitors": 71,
+        "pageviews": 127,
+        "impressions": 352,
+        "clicks": 3
+      },
+      {
+        "day": "2026-09-30",
+        "visitors": 52,
+        "pageviews": 103,
+        "impressions": 293,
+        "clicks": 2
+      },
+      {
+        "day": "2026-10-01",
+        "visitors": 64,
+        "pageviews": 141,
+        "impressions": 391,
+        "clicks": 0
+      }
+    ],
+    "geography": [
+      {
+        "country": "United States",
+        "visitors": 677
+      },
+      {
+        "country": "India",
+        "visitors": 404
+      },
+      {
+        "country": "Germany",
+        "visitors": 168
+      },
+      {
+        "country": "Italy",
+        "visitors": 157
+      },
+      {
+        "country": "United Kingdom",
+        "visitors": 152
+      },
+      {
+        "country": "Brazil",
+        "visitors": 118
+      },
+      {
+        "country": "Romania",
+        "visitors": 113
+      },
+      {
+        "country": "Canada",
+        "visitors": 106
+      },
+      {
+        "country": "Indonesia",
+        "visitors": 97
+      },
+      {
+        "country": "Australia",
+        "visitors": 78
+      },
+      {
+        "country": "France",
+        "visitors": 76
+      },
+      {
+        "country": "Japan",
+        "visitors": 70
+      },
+      {
+        "country": "The Netherlands",
+        "visitors": 66
+      },
+      {
+        "country": "Philippines",
+        "visitors": 65
+      },
+      {
+        "country": "China",
+        "visitors": 62
+      },
+      {
+        "country": "Pakistan",
+        "visitors": 62
+      },
+      {
+        "country": "Poland",
+        "visitors": 51
+      },
+      {
+        "country": "Malaysia",
+        "visitors": 50
+      },
+      {
+        "country": "Thailand",
+        "visitors": 47
+      },
+      {
+        "country": "Switzerland",
+        "visitors": 47
+      },
+      {
+        "country": "Singapore",
+        "visitors": 45
+      },
+      {
+        "country": "Mexico",
+        "visitors": 42
+      },
+      {
+        "country": "Nigeria",
+        "visitors": 41
+      },
+      {
+        "country": "Hong Kong",
+        "visitors": 40
+      },
+      {
+        "country": "Vietnam",
+        "visitors": 38
+      },
+      {
+        "country": "Egypt",
+        "visitors": 36
+      },
+      {
+        "country": "Spain",
+        "visitors": 32
+      },
+      {
+        "country": "Türkiye",
+        "visitors": 32
+      },
+      {
+        "country": "Bangladesh",
+        "visitors": 30
+      },
+      {
+        "country": "Sweden",
+        "visitors": 30
+      },
+      {
+        "country": "Taiwan",
+        "visitors": 30
+      },
+      {
+        "country": "United Arab Emirates",
+        "visitors": 27
+      },
+      {
+        "country": "Czechia",
+        "visitors": 25
+      },
+      {
+        "country": "Portugal",
+        "visitors": 25
+      },
+      {
+        "country": "Denmark",
+        "visitors": 24
+      },
+      {
+        "country": "South Africa",
+        "visitors": 24
+      },
+      {
+        "country": "Hungary",
+        "visitors": 23
+      },
+      {
+        "country": "Morocco",
+        "visitors": 23
+      },
+      {
+        "country": "Ukraine",
+        "visitors": 23
+      },
+      {
+        "country": "Argentina",
+        "visitors": 22
+      },
+      {
+        "country": "Iraq",
+        "visitors": 22
+      },
+      {
+        "country": "Greece",
+        "visitors": 19
+      },
+      {
+        "country": "Saudi Arabia",
+        "visitors": 19
+      },
+      {
+        "country": "Nepal",
+        "visitors": 17
+      },
+      {
+        "country": "Ecuador",
+        "visitors": 16
+      },
+      {
+        "country": "Austria",
+        "visitors": 15
+      },
+      {
+        "country": "Belgium",
+        "visitors": 15
+      },
+      {
+        "country": "South Korea",
+        "visitors": 15
+      },
+      {
+        "country": "Peru",
+        "visitors": 15
+      },
+      {
+        "country": "Norway",
+        "visitors": 15
+      },
+      {
+        "country": "Serbia",
+        "visitors": 14
+      },
+      {
+        "country": "Algeria",
+        "visitors": 14
+      },
+      {
+        "country": "Sri Lanka",
+        "visitors": 12
+      },
+      {
+        "country": "Ireland",
+        "visitors": 12
+      },
+      {
+        "country": "Slovakia",
+        "visitors": 11
+      },
+      {
+        "country": "Israel",
+        "visitors": 11
+      },
+      {
+        "country": "Lithuania",
+        "visitors": 11
+      },
+      {
+        "country": "Tunisia",
+        "visitors": 10
+      },
+      {
+        "country": "Kenya",
+        "visitors": 9
+      },
+      {
+        "country": "Chile",
+        "visitors": 9
+      },
+      {
+        "country": "Bulgaria",
+        "visitors": 9
+      },
+      {
+        "country": "New Zealand",
+        "visitors": 9
+      },
+      {
+        "country": "Russia",
+        "visitors": 9
+      },
+      {
+        "country": "Iran",
+        "visitors": 9
+      },
+      {
+        "country": "Georgia",
+        "visitors": 8
+      },
+      {
+        "country": "Croatia",
+        "visitors": 7
+      },
+      {
+        "country": "Colombia",
+        "visitors": 7
+      },
+      {
+        "country": "Albania",
+        "visitors": 7
+      },
+      {
+        "country": "Cyprus",
+        "visitors": 7
+      },
+      {
+        "country": "Venezuela",
+        "visitors": 7
+      },
+      {
+        "country": "Jordan",
+        "visitors": 7
+      },
+      {
+        "country": "Finland",
+        "visitors": 7
+      },
+      {
+        "country": "North Macedonia",
+        "visitors": 6
+      },
+      {
+        "country": "Bahamas",
+        "visitors": 6
+      },
+      {
+        "country": "Dominican Republic",
+        "visitors": 6
+      },
+      {
+        "country": "Malta",
+        "visitors": 5
+      },
+      {
+        "country": "Armenia",
+        "visitors": 5
+      },
+      {
+        "country": "Azerbaijan",
+        "visitors": 5
+      },
+      {
+        "country": "Estonia",
+        "visitors": 5
+      },
+      {
+        "country": "Qatar",
+        "visitors": 5
+      },
+      {
+        "country": "Botswana",
+        "visitors": 4
+      },
+      {
+        "country": "Ethiopia",
+        "visitors": 4
+      },
+      {
+        "country": "Latvia",
+        "visitors": 4
+      },
+      {
+        "country": "Panama",
+        "visitors": 4
+      },
+      {
+        "country": "Slovenia",
+        "visitors": 4
+      },
+      {
+        "country": "Honduras",
+        "visitors": 3
+      },
+      {
+        "country": "Libya",
+        "visitors": 3
+      },
+      {
+        "country": "Paraguay",
+        "visitors": 3
+      },
+      {
+        "country": "Ghana",
+        "visitors": 3
+      },
+      {
+        "country": "El Salvador",
+        "visitors": 3
+      },
+      {
+        "country": "Montenegro",
+        "visitors": 3
+      },
+      {
+        "country": "Sudan",
+        "visitors": 3
+      },
+      {
+        "country": "Moldova",
+        "visitors": 3
+      },
+      {
+        "country": "Uganda",
+        "visitors": 3
+      },
+      {
+        "country": "Kuwait",
+        "visitors": 3
+      },
+      {
+        "country": "Yemen",
+        "visitors": 2
+      },
+      {
+        "country": "Puerto Rico",
+        "visitors": 2
+      },
+      {
+        "country": "Belarus",
+        "visitors": 2
+      },
+      {
+        "country": "Guatemala",
+        "visitors": 2
+      },
+      {
+        "country": "Luxembourg",
+        "visitors": 2
+      },
+      {
+        "country": "Unknown",
+        "visitors": 2
+      },
+      {
+        "country": "Trinidad and Tobago",
+        "visitors": 2
+      },
+      {
+        "country": "Rwanda",
+        "visitors": 2
+      },
+      {
+        "country": "Uruguay",
+        "visitors": 2
+      },
+      {
+        "country": "Jamaica",
+        "visitors": 2
+      },
+      {
+        "country": "Bahrain",
+        "visitors": 2
+      },
+      {
+        "country": "Afghanistan",
+        "visitors": 2
+      },
+      {
+        "country": "Kazakhstan",
+        "visitors": 2
+      },
+      {
+        "country": "Guam",
+        "visitors": 1
+      },
+      {
+        "country": "Oman",
+        "visitors": 1
+      },
+      {
+        "country": "Somalia",
+        "visitors": 1
+      },
+      {
+        "country": "Bhutan",
+        "visitors": 1
+      },
+      {
+        "country": "Nicaragua",
+        "visitors": 1
+      },
+      {
+        "country": "Costa Rica",
+        "visitors": 1
+      },
+      {
+        "country": "Maldives",
+        "visitors": 1
+      },
+      {
+        "country": "Benin",
+        "visitors": 1
+      },
+      {
+        "country": "Haiti",
+        "visitors": 1
+      },
+      {
+        "country": "Palestine",
+        "visitors": 1
+      },
+      {
+        "country": "Cambodia",
+        "visitors": 1
+      },
+      {
+        "country": "Mauritius",
+        "visitors": 1
+      },
+      {
+        "country": "Bosnia and Herzegovina",
+        "visitors": 1
+      },
+      {
+        "country": "Iceland",
+        "visitors": 1
+      },
+      {
+        "country": "Syria",
+        "visitors": 1
+      },
+      {
+        "country": "Togo",
+        "visitors": 1
+      },
+      {
+        "country": "Myanmar",
+        "visitors": 1
+      },
+      {
+        "country": "Lebanon",
+        "visitors": 1
+      },
+      {
+        "country": "Mozambique",
+        "visitors": 1
+      },
+      {
+        "country": "Congo (DRC)",
+        "visitors": 1
+      },
+      {
+        "country": "Belize",
+        "visitors": 1
+      },
+      {
+        "country": "Seychelles",
+        "visitors": 1
+      },
+      {
+        "country": "Faroe Islands",
+        "visitors": 1
+      },
+      {
+        "country": "Tanzania",
+        "visitors": 1
+      },
+      {
+        "country": "Madagascar",
+        "visitors": 1
+      },
+      {
+        "country": "Brunei",
+        "visitors": 1
+      },
+      {
+        "country": "Grenada",
+        "visitors": 1
+      }
+    ],
+    "clickQuality": [
+      {
+        "clicks": 19,
+        "first_impression_clicks": 18,
+        "clicks_without_impression": 0,
+        "distinct_clicked_impression_ids": 18
+      }
+    ],
+    "sponsorTotals": [
+      {
+        "sponsor": "mycodosing",
+        "impressions": 1882,
+        "clicks": 6,
+        "reached_users": 505,
+        "clicking_users": 5
+      },
+      {
+        "sponsor": "stickering.com",
+        "impressions": 1879,
+        "clicks": 8,
+        "reached_users": 506,
+        "clicking_users": 8
+      },
+      {
+        "sponsor": "sloliday",
+        "impressions": 1864,
+        "clicks": 5,
+        "reached_users": 503,
+        "clicking_users": 5
+      }
+    ],
+    "matchedCTR": [
+      {
+        "qualified_impressions": 5625,
+        "clicked_impressions": 18,
+        "orphan_clicked_ids": 0
+      }
+    ],
+    "sponsorGeography": [
+      {
+        "country": "United States",
+        "reached_users": 82
+      },
+      {
+        "country": "India",
+        "reached_users": 46
+      },
+      {
+        "country": "Italy",
+        "reached_users": 35
+      },
+      {
+        "country": "United Kingdom",
+        "reached_users": 27
+      },
+      {
+        "country": "Brazil",
+        "reached_users": 22
+      },
+      {
+        "country": "Germany",
+        "reached_users": 21
+      },
+      {
+        "country": "Canada",
+        "reached_users": 19
+      },
+      {
+        "country": "Indonesia",
+        "reached_users": 13
+      },
+      {
+        "country": "Pakistan",
+        "reached_users": 12
+      },
+      {
+        "country": "China",
+        "reached_users": 11
+      },
+      {
+        "country": "Romania",
+        "reached_users": 10
+      },
+      {
+        "country": "Japan",
+        "reached_users": 10
+      },
+      {
+        "country": "The Netherlands",
+        "reached_users": 10
+      },
+      {
+        "country": "Mexico",
+        "reached_users": 9
+      },
+      {
+        "country": "Egypt",
+        "reached_users": 8
+      },
+      {
+        "country": "Australia",
+        "reached_users": 8
+      },
+      {
+        "country": "Philippines",
+        "reached_users": 8
+      },
+      {
+        "country": "Hong Kong",
+        "reached_users": 8
+      },
+      {
+        "country": "Saudi Arabia",
+        "reached_users": 7
+      },
+      {
+        "country": "Malaysia",
+        "reached_users": 7
+      },
+      {
+        "country": "France",
+        "reached_users": 6
+      },
+      {
+        "country": "Vietnam",
+        "reached_users": 6
+      },
+      {
+        "country": "Nigeria",
+        "reached_users": 5
+      },
+      {
+        "country": "Poland",
+        "reached_users": 5
+      },
+      {
+        "country": "United Arab Emirates",
+        "reached_users": 5
+      },
+      {
+        "country": "Switzerland",
+        "reached_users": 5
+      },
+      {
+        "country": "Thailand",
+        "reached_users": 4
+      },
+      {
+        "country": "Sweden",
+        "reached_users": 4
+      },
+      {
+        "country": "Ukraine",
+        "reached_users": 4
+      },
+      {
+        "country": "Argentina",
+        "reached_users": 4
+      },
+      {
+        "country": "Belgium",
+        "reached_users": 4
+      },
+      {
+        "country": "Singapore",
+        "reached_users": 4
+      },
+      {
+        "country": "Azerbaijan",
+        "reached_users": 4
+      },
+      {
+        "country": "Czechia",
+        "reached_users": 3
+      },
+      {
+        "country": "Hungary",
+        "reached_users": 3
+      },
+      {
+        "country": "Iraq",
+        "reached_users": 3
+      },
+      {
+        "country": "Spain",
+        "reached_users": 3
+      },
+      {
+        "country": "Austria",
+        "reached_users": 3
+      },
+      {
+        "country": "Bangladesh",
+        "reached_users": 3
+      },
+      {
+        "country": "Portugal",
+        "reached_users": 3
+      },
+      {
+        "country": "Bulgaria",
+        "reached_users": 2
+      },
+      {
+        "country": "Taiwan",
+        "reached_users": 2
+      },
+      {
+        "country": "Türkiye",
+        "reached_users": 2
+      },
+      {
+        "country": "Cyprus",
+        "reached_users": 2
+      },
+      {
+        "country": "Morocco",
+        "reached_users": 2
+      },
+      {
+        "country": "Israel",
+        "reached_users": 2
+      },
+      {
+        "country": "Peru",
+        "reached_users": 2
+      },
+      {
+        "country": "Greece",
+        "reached_users": 2
+      },
+      {
+        "country": "Lithuania",
+        "reached_users": 2
+      },
+      {
+        "country": "Ireland",
+        "reached_users": 2
+      },
+      {
+        "country": "Georgia",
+        "reached_users": 2
+      },
+      {
+        "country": "North Macedonia",
+        "reached_users": 2
+      },
+      {
+        "country": "South Africa",
+        "reached_users": 2
+      },
+      {
+        "country": "Iran",
+        "reached_users": 2
+      },
+      {
+        "country": "Venezuela",
+        "reached_users": 1
+      },
+      {
+        "country": "Sudan",
+        "reached_users": 1
+      },
+      {
+        "country": "Albania",
+        "reached_users": 1
+      },
+      {
+        "country": "Slovenia",
+        "reached_users": 1
+      },
+      {
+        "country": "Estonia",
+        "reached_users": 1
+      },
+      {
+        "country": "Luxembourg",
+        "reached_users": 1
+      },
+      {
+        "country": "Tunisia",
+        "reached_users": 1
+      },
+      {
+        "country": "Sri Lanka",
+        "reached_users": 1
+      },
+      {
+        "country": "Slovakia",
+        "reached_users": 1
+      },
+      {
+        "country": "Russia",
+        "reached_users": 1
+      },
+      {
+        "country": "Ecuador",
+        "reached_users": 1
+      },
+      {
+        "country": "Nepal",
+        "reached_users": 1
+      },
+      {
+        "country": "South Korea",
+        "reached_users": 1
+      },
+      {
+        "country": "Jordan",
+        "reached_users": 1
+      },
+      {
+        "country": "Botswana",
+        "reached_users": 1
+      },
+      {
+        "country": "Tanzania",
+        "reached_users": 1
+      },
+      {
+        "country": "Moldova",
+        "reached_users": 1
+      },
+      {
+        "country": "Colombia",
+        "reached_users": 1
+      },
+      {
+        "country": "Costa Rica",
+        "reached_users": 1
+      },
+      {
+        "country": "Latvia",
+        "reached_users": 1
+      },
+      {
+        "country": "Paraguay",
+        "reached_users": 1
+      },
+      {
+        "country": "Bahrain",
+        "reached_users": 1
+      },
+      {
+        "country": "Denmark",
+        "reached_users": 1
+      },
+      {
+        "country": "Malta",
+        "reached_users": 1
+      },
+      {
+        "country": "Dominican Republic",
+        "reached_users": 1
+      }
+    ]
+  },
+  "queries": {
+    "coverage": "SELECT event, properties.$virt_traffic_type AS traffic_type, count() AS events, uniqExact(person_id) AS visitors, min(timestamp) AS first_seen, max(timestamp) AS last_seen FROM events WHERE timestamp >= toDateTime('2026-09-02 00:00:00') AND timestamp < toDateTime('2026-10-02 00:00:00') AND properties.$host IN ('www.unmarker.it','unmarker.it') AND distinct_id NOT IN ('01a0e2e9-7c76-72a7-9449-e421f7747a6c','01a0e2ea-dfde-7f19-92c7-886a93a9a0a5') AND event IN ('$pageview','sponsor_impression','sponsor_clicked') GROUP BY event, traffic_type ORDER BY event, events DESC LIMIT 30",
+    "sponsorAudit": "SELECT event, properties.sponsor_tracking_version AS tracking_version, properties.sponsor_kind AS sponsor_kind, properties.sponsor_location AS location, count() AS events, uniqExact(properties.sponsor_impression_id) AS impression_ids, min(timestamp) AS first_seen, max(timestamp) AS last_seen FROM events WHERE timestamp >= toDateTime('2026-09-02 00:00:00') AND timestamp < toDateTime('2026-10-02 00:00:00') AND properties.$host IN ('www.unmarker.it','unmarker.it') AND distinct_id NOT IN ('01a0e2e9-7c76-72a7-9449-e421f7747a6c','01a0e2ea-dfde-7f19-92c7-886a93a9a0a5') AND event IN ('sponsor_impression','sponsor_clicked') AND properties.$virt_traffic_type = 'Regular' GROUP BY event, tracking_version, sponsor_kind, location ORDER BY event, events DESC LIMIT 30",
+    "sponsors": "SELECT properties.sponsor_id AS sponsor, properties.sponsor_location AS location, countIf(event = 'sponsor_impression') AS impressions, countIf(event = 'sponsor_clicked') AS clicks, uniqExactIf(person_id, event = 'sponsor_impression') AS reached_users, uniqExactIf(person_id, event = 'sponsor_clicked') AS clicking_users FROM events WHERE timestamp >= toDateTime('2026-09-02 00:00:00') AND timestamp < toDateTime('2026-10-02 00:00:00') AND properties.$host IN ('www.unmarker.it','unmarker.it') AND distinct_id NOT IN ('01a0e2e9-7c76-72a7-9449-e421f7747a6c','01a0e2ea-dfde-7f19-92c7-886a93a9a0a5') AND properties.$virt_traffic_type = 'Regular' AND event IN ('sponsor_impression','sponsor_clicked') GROUP BY sponsor, location ORDER BY sponsor, location LIMIT 50",
+    "daily": "SELECT toDate(timestamp) AS day, uniqExactIf(person_id, event = '$pageview') AS visitors, countIf(event = '$pageview') AS pageviews, countIf(event = 'sponsor_impression') AS impressions, countIf(event = 'sponsor_clicked') AS clicks FROM events WHERE timestamp >= toDateTime('2026-09-02 00:00:00') AND timestamp < toDateTime('2026-10-02 00:00:00') AND properties.$host IN ('www.unmarker.it','unmarker.it') AND distinct_id NOT IN ('01a0e2e9-7c76-72a7-9449-e421f7747a6c','01a0e2ea-dfde-7f19-92c7-886a93a9a0a5') AND properties.$virt_traffic_type = 'Regular' AND event IN ('$pageview','sponsor_impression','sponsor_clicked') GROUP BY day ORDER BY day LIMIT 40",
+    "geography": "SELECT country, count() AS visitors FROM (SELECT person_id, argMax(coalesce(nullIf(properties.$geoip_country_name,''),'Unknown'), timestamp) AS country FROM events WHERE timestamp >= toDateTime('2026-09-02 00:00:00') AND timestamp < toDateTime('2026-10-02 00:00:00') AND properties.$host IN ('www.unmarker.it','unmarker.it') AND distinct_id NOT IN ('01a0e2e9-7c76-72a7-9449-e421f7747a6c','01a0e2ea-dfde-7f19-92c7-886a93a9a0a5') AND properties.$virt_traffic_type = 'Regular' AND event = '$pageview' GROUP BY person_id) GROUP BY country ORDER BY visitors DESC LIMIT 150",
+    "clickQuality": "SELECT count() AS clicks, countIf(properties.first_click_for_impression = true) AS first_impression_clicks, countIf(properties.sponsor_impression_id IS NULL OR properties.sponsor_impression_id = '') AS clicks_without_impression, uniqExact(properties.sponsor_impression_id) AS distinct_clicked_impression_ids FROM events WHERE timestamp >= toDateTime('2026-09-02 00:00:00') AND timestamp < toDateTime('2026-10-02 00:00:00') AND properties.$host IN ('www.unmarker.it','unmarker.it') AND distinct_id NOT IN ('01a0e2e9-7c76-72a7-9449-e421f7747a6c','01a0e2ea-dfde-7f19-92c7-886a93a9a0a5') AND properties.$virt_traffic_type = 'Regular' AND event = 'sponsor_clicked'",
+    "sponsorTotals": "SELECT properties.sponsor_id AS sponsor, countIf(event = 'sponsor_impression') AS impressions, countIf(event = 'sponsor_clicked') AS clicks, uniqExactIf(person_id, event = 'sponsor_impression') AS reached_users, uniqExactIf(person_id, event = 'sponsor_clicked') AS clicking_users FROM events WHERE timestamp >= toDateTime('2026-09-02 00:00:00') AND timestamp < toDateTime('2026-10-02 00:00:00') AND properties.$host IN ('www.unmarker.it','unmarker.it') AND distinct_id NOT IN ('01a0e2e9-7c76-72a7-9449-e421f7747a6c','01a0e2ea-dfde-7f19-92c7-886a93a9a0a5') AND properties.$virt_traffic_type = 'Regular' AND event IN ('sponsor_impression','sponsor_clicked') GROUP BY sponsor ORDER BY impressions DESC LIMIT 30",
+    "matchedCTR": "SELECT countIf(impressions > 0) AS qualified_impressions, countIf(impressions > 0 AND clicks > 0) AS clicked_impressions, countIf(impressions = 0 AND clicks > 0) AS orphan_clicked_ids FROM (SELECT properties.sponsor_impression_id AS impression_id, countIf(event = 'sponsor_impression') AS impressions, countIf(event = 'sponsor_clicked') AS clicks FROM events WHERE timestamp >= toDateTime('2026-09-02 00:00:00') AND timestamp < toDateTime('2026-10-02 00:00:00') AND properties.$host IN ('www.unmarker.it','unmarker.it') AND distinct_id NOT IN ('01a0e2e9-7c76-72a7-9449-e421f7747a6c','01a0e2ea-dfde-7f19-92c7-886a93a9a0a5') AND properties.$virt_traffic_type = 'Regular' AND event IN ('sponsor_impression','sponsor_clicked') GROUP BY impression_id)",
+    "sponsorGeography": "SELECT country, count() AS reached_users FROM (SELECT person_id, argMax(coalesce(nullIf(properties.$geoip_country_name,''),'Unknown'), timestamp) AS country FROM events WHERE timestamp >= toDateTime('2026-09-02 00:00:00') AND timestamp < toDateTime('2026-10-02 00:00:00') AND properties.$host IN ('www.unmarker.it','unmarker.it') AND distinct_id NOT IN ('01a0e2e9-7c76-72a7-9449-e421f7747a6c','01a0e2ea-dfde-7f19-92c7-886a93a9a0a5') AND properties.$virt_traffic_type = 'Regular' AND event = 'sponsor_impression' GROUP BY person_id) GROUP BY country ORDER BY reached_users DESC LIMIT 150"
+  }
+}

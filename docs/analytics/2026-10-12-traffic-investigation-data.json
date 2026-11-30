@@ -1,0 +1,65 @@
+{
+  "analysis_date": "2026-10-12",
+  "project": {
+    "id": 104940,
+    "name": "Unmarker.it",
+    "timezone": "UTC"
+  },
+  "access": "CLI project access denied; live reads through authorized Chrome tabs",
+  "september": {
+    "before": "2026-09-12/2026-09-17",
+    "after": "2026-09-19/2026-09-24",
+    "posthog_before_visitors_display": "1.41K",
+    "posthog_after_visitors": 291,
+    "posthog_before_pageviews_display": "3.69K",
+    "posthog_after_pageviews": 980,
+    "gsc_clicks_before": 692,
+    "gsc_clicks_after": 824,
+    "gsc_impressions_before": 8939,
+    "gsc_impressions_after": 5742
+  },
+  "october": {
+    "before": "2026-09-26/2026-10-02",
+    "after": "2026-10-03/2026-10-09",
+    "posthog_visitors_before": 306,
+    "posthog_visitors_after": 310,
+    "posthog_sessions_before": 545,
+    "posthog_sessions_after": 535,
+    "posthog_pageviews_before_display": "920",
+    "posthog_pageviews_after_display": "1.11K",
+    "gsc_clicks_before": 877,
+    "gsc_clicks_after": 752,
+    "gsc_impressions_before": 5978,
+    "gsc_impressions_after": 5909,
+    "gsc_position_before": 6.8,
+    "gsc_position_after": 6.7,
+    "query_unmark_it": {
+      "clicks_before": 146,
+      "clicks_after": 16,
+      "impressions_before": 164,
+      "impressions_after": 22
+    }
+  },
+  "posthog_filters": {
+    "domains": "All domains",
+    "filter_test_accounts": false,
+    "sampling": "UI default, not independently verified"
+  },
+  "historical_sources": [
+    "2026-09-27-traffic-drop.md",
+    "2026-09-27-query-evidence.json",
+    "2026-09-27-attribution-production-verification.md"
+  ],
+  "code_evidence": [
+    "src/lib/analytics.ts:229",
+    "src/lib/analytics.ts:309",
+    "src/components/CookieConsent.tsx:110"
+  ],
+  "caveats": [
+    "PostHog consented identities are not physical people or total traffic",
+    "GSC clicks are not completed visits and use a different daily timezone",
+    "No CDN logs or consent acceptance denominator available",
+    "Rounded UI figures must not be treated as exact values",
+    "Historical production attribution fix evidence is from September 27, not a new production test"
+  ]
+}

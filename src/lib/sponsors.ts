@@ -39,6 +39,14 @@ export const sponsors: Sponsor[] = [
     url: "https://www.sloliday.com/en",
     icon: "/sponsors/sloliday.ico",
   },
+  {
+    id: "mememagic",
+    kind: "house",
+    name: "Mememagic",
+    claim: "Check the rarity of any 4chan /biz/ post number.",
+    url: "https://mememagic.biz/",
+    icon: "/sponsors/mememagic.ico",
+  },
 ];
 
 export const TOTAL_SPONSOR_SLOTS = 20;

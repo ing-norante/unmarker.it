@@ -1,0 +1,344 @@
+{
+  "source": "Google Search Console UI via Chrome authenticated as requested; manually read visible report values, not an API export",
+  "property": "sc-domain:unmarker.it",
+  "searchType": "Web (testo)",
+  "latestDate": "2026-09-24",
+  "timezone": "America/Los_Angeles",
+  "before": {
+    "start": "2026-09-12",
+    "end": "2026-09-17",
+    "clicks": 692,
+    "impressions": 8939,
+    "ctrPercent": 7.7,
+    "position": 7.3
+  },
+  "after": {
+    "start": "2026-09-19",
+    "end": "2026-09-24",
+    "clicks": 824,
+    "impressions": 5742,
+    "ctrPercent": 14.4,
+    "position": 7.8
+  },
+  "devices": [
+    [
+      "Mobile",
+      391,
+      563,
+      4477,
+      2810
+    ],
+    [
+      "Desktop",
+      292,
+      247,
+      4380,
+      2864
+    ],
+    [
+      "Tablet",
+      9,
+      14,
+      82,
+      68
+    ]
+  ],
+  "deviceColumns": [
+    "device",
+    "beforeClicks",
+    "afterClicks",
+    "beforeImpressions",
+    "afterImpressions"
+  ],
+  "countries": [
+    [
+      "United Kingdom",
+      36,
+      248,
+      431,
+      520
+    ],
+    [
+      "United States",
+      79,
+      95,
+      1182,
+      802
+    ],
+    [
+      "India",
+      113,
+      92,
+      1137,
+      572
+    ],
+    [
+      "Italy",
+      24,
+      29,
+      426,
+      236
+    ],
+    [
+      "Canada",
+      15,
+      29,
+      228,
+      130
+    ],
+    [
+      "Indonesia",
+      26,
+      22,
+      569,
+      367
+    ],
+    [
+      "Germany",
+      37,
+      18,
+      349,
+      179
+    ],
+    [
+      "Brazil",
+      23,
+      17,
+      501,
+      196
+    ]
+  ],
+  "countryColumns": [
+    "country",
+    "beforeClicks",
+    "afterClicks",
+    "beforeImpressions",
+    "afterImpressions"
+  ],
+  "pages": [
+    [
+      "https://www.unmarker.it/",
+      678,
+      803,
+      8897,
+      5691
+    ],
+    [
+      "https://unmarker.it/",
+      12,
+      11,
+      42,
+      36
+    ],
+    [
+      "https://www.unmarker.it/zh-hans/",
+      3,
+      10,
+      19,
+      37
+    ]
+  ],
+  "pageColumns": [
+    "page",
+    "beforeClicks",
+    "afterClicks",
+    "beforeImpressions",
+    "afterImpressions"
+  ],
+  "queryExamples": [
+    [
+      "unmark it",
+      6,
+      212,
+      7,
+      241
+    ],
+    [
+      "unmarker",
+      23,
+      44,
+      43,
+      74
+    ],
+    [
+      "unmarker it",
+      20,
+      30,
+      31,
+      33
+    ],
+    [
+      "remove ai watermark",
+      19,
+      7,
+      552,
+      142
+    ],
+    [
+      "hidden ai watermark remover",
+      21,
+      11,
+      24,
+      13
+    ],
+    [
+      "ai invisible watermark remover",
+      17,
+      7,
+      26,
+      18
+    ]
+  ],
+  "queryColumns": [
+    "query",
+    "beforeClicks",
+    "afterClicks",
+    "beforeImpressions",
+    "afterImpressions"
+  ],
+  "excludeUnmark": {
+    "filter": "Query does not contain unmark",
+    "before": {
+      "clicks": 293,
+      "impressionsDisplay": "4.99K",
+      "ctrPercent": 5.9,
+      "position": 8.3
+    },
+    "after": {
+      "clicks": 252,
+      "impressionsDisplay": "2.64K",
+      "ctrPercent": 9.5,
+      "position": 10.8
+    },
+    "caveat": "Filtered query totals omit anonymized queries; proxy for generic searches, not an exhaustive non-brand partition."
+  },
+  "nativeNonBrand": {
+    "beforeClicks": 635,
+    "afterClicks": 730,
+    "note": "Google's AI classifier includes 'unmark it' in non-brand; do not treat this as a reliable separation for this investigation."
+  },
+  "daily": [
+    {
+      "date": "2026-09-01",
+      "clicks": 106,
+      "impressions": 1629
+    },
+    {
+      "date": "2026-09-02",
+      "clicks": 102,
+      "impressions": 1754
+    },
+    {
+      "date": "2026-09-03",
+      "clicks": 103,
+      "impressions": 1574
+    },
+    {
+      "date": "2026-09-04",
+      "clicks": 116,
+      "impressions": 1517
+    },
+    {
+      "date": "2026-09-05",
+      "clicks": 96,
+      "impressions": 1123
+    },
+    {
+      "date": "2026-09-06",
+      "clicks": 103,
+      "impressions": 1155
+    },
+    {
+      "date": "2026-09-07",
+      "clicks": 121,
+      "impressions": 1330
+    },
+    {
+      "date": "2026-09-08",
+      "clicks": 99,
+      "impressions": 1201
+    },
+    {
+      "date": "2026-09-09",
+      "clicks": 136,
+      "impressions": 1353
+    },
+    {
+      "date": "2026-09-10",
+      "clicks": 117,
+      "impressions": 1278
+    },
+    {
+      "date": "2026-09-11",
+      "clicks": 108,
+      "impressions": 1263
+    },
+    {
+      "date": "2026-09-12",
+      "clicks": 102,
+      "impressions": 1137
+    },
+    {
+      "date": "2026-09-13",
+      "clicks": 122,
+      "impressions": 1216
+    },
+    {
+      "date": "2026-09-14",
+      "clicks": 122,
+      "impressions": 1335
+    },
+    {
+      "date": "2026-09-15",
+      "clicks": 97,
+      "impressions": 1184
+    },
+    {
+      "date": "2026-09-16",
+      "clicks": 111,
+      "impressions": 1385
+    },
+    {
+      "date": "2026-09-17",
+      "clicks": 138,
+      "impressions": 2682
+    },
+    {
+      "date": "2026-09-18",
+      "clicks": 170,
+      "impressions": 2915
+    },
+    {
+      "date": "2026-09-19",
+      "clicks": 142,
+      "impressions": 979
+    },
+    {
+      "date": "2026-09-20",
+      "clicks": 123,
+      "impressions": 939
+    },
+    {
+      "date": "2026-09-21",
+      "clicks": 129,
+      "impressions": 980
+    },
+    {
+      "date": "2026-09-22",
+      "clicks": 136,
+      "impressions": 972
+    },
+    {
+      "date": "2026-09-23",
+      "clicks": 177,
+      "impressions": 1024
+    },
+    {
+      "date": "2026-09-24",
+      "clicks": 117,
+      "impressions": 848
+    }
+  ],
+  "comparisonUrl": "https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Aunmarker.it&start_date=20260919&end_date=20260924&compare_start_date=20260912&compare_end_date=20260917",
+  "exportNote": "UI CSV export blocked by Chrome ERR_BLOCKED_BY_CLIENT; no browser protection changed."
+}
